@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost,unit_price,min_stock
+P001,Fone Bluetooth Pro,Eletronicos,95.00,189.90,15
+P002,Carregador Turbo USB-C,Acessorios,22.00,59.90,30
+P003,Mochila Executiva Impermeavel,Acessorios,68.00,149.90,12
+P004,Garrafa Termica Inox 750ml,Casa e Utilidades,28.00,69.90,20
+P005,Luminaria LED de Mesa,Casa e Utilidades,45.00,99.90,10
+P006,Teclado Mecanico Compacto,Eletronicos,140.00,279.90,10
+P007,Suporte Articulado Notebook,Acessorios,35.00,79.90,15
+P008,Smartwatch Fit Active,Eletronicos,160.00,319.90,8
+P009,Kit Organizadores Viagem,Casa e Utilidades,19.00,49.90,25
+P010,Mouse Sem Fio Ergonomico,Eletronicos,42.00,89.90,20
